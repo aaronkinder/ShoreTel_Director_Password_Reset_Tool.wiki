@@ -1,0 +1,1 @@
+Welcome to the ShoreTel_Director_Password_Reset_Tool wiki!
